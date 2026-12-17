@@ -1,0 +1,31 @@
+Date,Sex,Age,Barangay,Health_Concern,Service_Type,Status
+2026-01-05,F,24,La Fortuna,Fever,Consultation,Recovered
+2026-01-08,M,36,La Fortuna,Cough,Consultation,Improved
+2026-01-12,F,31,La Fortuna,Hypertension,Follow-up,Ongoing
+2026-01-17,M,8,La Fortuna,Fever,Consultation,Recovered
+2026-02-02,F,27,La Fortuna,Prenatal,Maternal Care,Ongoing
+2026-02-06,M,42,La Fortuna,Cough,Consultation,Improved
+2026-02-14,F,55,La Fortuna,Diabetes,Follow-up,Ongoing
+2026-02-20,M,19,La Fortuna,Skin Infection,Consultation,Recovered
+2026-03-03,F,3,La Fortuna,Fever,Consultation,Recovered
+2026-03-11,M,61,La Fortuna,Hypertension,Follow-up,Ongoing
+2026-03-16,F,40,La Fortuna,Cough,Consultation,Improved
+2026-03-25,M,29,La Fortuna,Injury,First Aid,Recovered
+2026-04-04,F,22,La Fortuna,Prenatal,Maternal Care,Ongoing
+2026-04-09,M,47,La Fortuna,Diabetes,Follow-up,Ongoing
+2026-04-18,F,16,La Fortuna,Fever,Consultation,Recovered
+2026-05-01,M,33,La Fortuna,Cough,Consultation,Improved
+2026-05-08,F,68,La Fortuna,Hypertension,Follow-up,Ongoing
+2026-05-15,M,12,La Fortuna,Skin Infection,Consultation,Recovered
+2026-06-02,F,30,La Fortuna,Prenatal,Maternal Care,Ongoing
+2026-06-10,M,52,La Fortuna,Diabetes,Follow-up,Ongoing
+2026-06-21,F,5,La Fortuna,Fever,Consultation,Recovered
+2026-07-03,M,26,La Fortuna,Cough,Consultation,Improved
+2026-07-12,F,44,La Fortuna,Hypertension,Follow-up,Ongoing
+2026-07-19,M,17,La Fortuna,Injury,First Aid,Recovered
+2026-08-04,F,38,La Fortuna,Fever,Consultation,Recovered
+2026-08-13,M,71,La Fortuna,Hypertension,Follow-up,Ongoing
+2026-08-22,F,25,La Fortuna,Cough,Consultation,Improved
+2026-09-05,M,9,La Fortuna,Fever,Consultation,Recovered
+2026-09-14,F,49,La Fortuna,Diabetes,Follow-up,Ongoing
+2026-09-26,M,34,La Fortuna,Skin Infection,Consultation,Recovered

@@ -1,0 +1,24 @@
+STREAMLIT CLOUD / GITHUB DEPLOYMENT
+
+1. Extract this ZIP file.
+2. Create a GitHub repository, for example:
+   barangay-health-records-analysis
+3. Upload the project contents. Keep this structure:
+   app.py
+   requirements.txt
+   README.txt
+   DEPLOYMENT.txt
+   Barangay_Health_Records_Analysis.ipynb
+   data/sample_health_records.csv
+4. Open https://share.streamlit.io/ and sign in with GitHub.
+5. Choose "Create app", select your repository and the main branch.
+6. Set the main file path to: app.py
+7. Deploy.
+
+The app displays the bundled synthetic sample dataset by default. To analyze actual data,
+use the CSV uploader in the sidebar. Required CSV headers:
+Date, Sex, Age, Barangay, Health_Concern, Service_Type, Status
+
+IMPORTANT:
+The bundled sample CSV is synthetic demonstration data only. Replace it with verified,
+authorized, de-identified records for research. Do not upload personal identifiers.
